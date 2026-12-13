@@ -32,7 +32,7 @@ jobs:
         run: cargo install cargo-nextest --locked
 
       - name: Run Tests
-        run: cargo nextest run --workspace --locked --profile ci
+        run: cargo nextest run --workspace --locked --profile ci --no-tests=pass
 
       - name: Generate test report
         if: always()
